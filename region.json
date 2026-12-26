@@ -1,0 +1,50 @@
+{
+  "slug":"jeonbuk",
+  "name":"전북",
+  "en":"JEONBUK",
+  "tag":"단풍 비친 연못에서 한옥 골목까지",
+  "places":[
+    {
+      "name":"내장산 우화정",
+      "en":"Uhwajeong Pavilion",
+      "theme":"mountain",
+      "model":"pavilion",
+      "time":"morning",
+      "item":"단풍 책갈피",
+      "fact":"내장산 입구의 연못을 들여다보세요. 가을이면 물 위에 우화정과 울긋불긋한 단풍이 함께 비쳐요.",
+      "question":"내장산 단풍과 함께 연못에 비치는 정자의 이름은 무엇일까요?",
+      "answers":["광한루","우화정","촉석루"],
+      "correct":1
+    },
+    {
+      "name":"익산 미륵사지",
+      "en":"Mireuksa Temple Site",
+      "theme":"garden",
+      "model":"pagoda",
+      "time":"dusk",
+      "item":"석탑 모형",
+      "fact":"노을이 비치는 석탑의 돌 사이를 상상해 보세요. 탑 안에서 발견된 기록에 백제 무왕의 이야기가 담겨 있어요.",
+      "question":"익산 미륵사지 석탑이 세워진 나라는 어디일까요?",
+      "answers":["고구려","신라","백제"],
+      "correct":2
+    },
+    {
+      "name":"전주한옥마을",
+      "en":"Jeonju Hanok Village",
+      "theme":"village",
+      "model":"hanok",
+      "time":"night",
+      "item":"한지 등불",
+      "fact":"풍남동과 교동 일대에는 기와지붕이 이어져요. 골목을 걷다 보면 경기전과 오목대도 만날 수 있어요.",
+      "question":"전주한옥마을에서 오목대와 함께 찾아볼 수 있는 곳은 어디일까요?",
+      "answers":["경기전","경회루","동궁과 월지"],
+      "correct":0
+    }
+  ],
+  "sources":[
+    "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=62b38e2f-f704-4ee5-8884-4f8c2fd2ae49",
+    "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=11%2C00110000%2C35&pageNo=1_1_1_0",
+    "https://m.iksan.go.kr/01kr/images/iksannews/111223.pdf#page=6",
+    "https://hanok.jeonju.go.kr/contents/info"
+  ]
+}
